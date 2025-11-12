@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    
+    @font-face {
+      font-family: NotoSans;
+      src: url(assets/fonts/NotoSans-VariableFont_wdth,wght.ttf);
+    }
+    body {
+      padding: 30px;
+      font-family: NotoSans;
+      background-image: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+    }
+
+    button:hover {
+      background-color:hsl(217, 61%, 90%);
+      cursor: pointer;
+    }
+
+    button:focus {
+      background-color: hsl(3, 86%, 64%);
+      cursor: pointer;
+    }
+
+    button {
+      border-radius: 16px;
+      padding: 4px  8px;
+      border:hsl(217, 61%, 90%) 2px solid;
+      background-color: white;
+      color: hsl(226, 25%, 17%);
+      cursor: pointer;
+    }
+
+
+    .right {
+      display: inline;
+      align-items: flex-end;
+      justify-content: flex-end;
+      margin-left: auto;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: start;
+      gap: 1rem;
+    }
+
+    .card {
+      border-radius: 8px;
+      border:hsl(217, 61%, 90%) 1px solid;
+      box-shadow: inset;
+      padding: 16px;
+      gap: 5px;
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-sizing: border-box;
+    }
+
+    .toggle-oval {
+      position: relative;
+      background-color: hsl(3, 77%, 44%);
+      width: 48px;
+      height: 24px;
+      border-radius: 14px;
+      justify-content: center;
+    }
+
+    .toggle-oval:hover {
+      background-color: hsl(3, 86%, 64%);
+    }
+
+    .toggle-circle {
+      background-color: white;
+      width: 18px;
+      height: 18px;
+      border-radius: 12px;
+      position: absolute;
+      z-index: 10;
+      transition: left 0.3s ease;
+      top: 12.5%;
+      left: 3px;
+    }
+
+    .text-wrapper {
+      cursor: pointer;
+      margin-top: 0;
+      padding-top: 0;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .wrapper {
+      width: 100%;
+      margin: 0 auto;
+      box-sizing: border-box;
+      max-width: 1200px;
+    }
+
+    .extension-header {
+      border: hsl(217, 61%, 90%) 1px solid;
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 10%;
+      background-color: white;
+      box-sizing: border-box;
+      justify-content: space-between;
+      width: 100%;
+    }
+    .extension-header, .title-section {
+      flex-wrap: wrap;
+    }
+
+    .title-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .bottom {
+      display: flex;
+      align-items: center;
+    }
+
+    .toggle-wrapper {
+      display: flex;
+      align-items: center;
+      margin-left: auto;
+    }
+
+    .card-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1rem;
+    }
+
+    @media (max-width: 500px) {
+      .card-section {
+        grid-template-columns: 1fr;
+      }
+      .title-section {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .right {
+        display: flex;
+        flex-wrap: wrap;             /* allow wrapping if needed */
+        gap: 0.5rem;
+        justify-content: flex-start;
+        width: 100%;
+        margin-bottom: 6px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+  <div class="extension-header">
+    <img src="assets/images/logo.svg">
+    <img src="assets/images/icon-moon.svg" id="viewmode" style=" cursor: pointer; background-color: hsl(0, 0%, 78%); padding: 5px; border-radius: 5px;">
+  </div>
+
+  <div class="title-section">
+    <h1 style="font-size: 24px;"> Extensions List </h1>
+    <div class="right" style="margin-left: auto;">
+      <button> All </button>
+      <button> Active </button>
+      <button> Inactive </button>
+    </div>
+  </div>
+
+  <section class="card-section">
+  </section>
+</div>
+  
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
